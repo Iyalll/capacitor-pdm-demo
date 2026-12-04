@@ -1,0 +1,1 @@
+{"id":"NASA_EOS","name":"电解电容模组 · 电应力","source":"NASA #14（6 只）","desc":"6 只电解电容，电应力加速老化","kind":"rul","scene":"module","t_unit":"h","unit_zh":"小时","cap_thr":20.0,"t_max":194.0,"racks":[{"name":"模组 1","modules":[{"name":"模组 1","assets":["EOS-C1","EOS-C2","EOS-C3","EOS-C4","EOS-C5","EOS-C6"]}]}],"levels":["NORMAL","WATCH","WARNING","CRITICAL"]}

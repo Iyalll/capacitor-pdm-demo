@@ -1,0 +1,1 @@
+{"id":"CAPDATA3","name":"电解电容模组 · 存储老化","source":"CAPDATA3（8 只）","desc":"8 只电解电容，高温存储老化","kind":"rul","scene":"module","t_unit":"h","unit_zh":"小时","cap_thr":20.0,"t_max":560.0,"racks":[{"name":"模组 1","modules":[{"name":"模组 1","assets":["CAP3-C1","CAP3-C2","CAP3-C3","CAP3-C4","CAP3-C5","CAP3-C6","CAP3-C7","CAP3-C8"]}]}],"levels":["NORMAL","WATCH","WARNING","CRITICAL"]}

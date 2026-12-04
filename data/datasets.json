@@ -1,0 +1,1 @@
+[{"id":"REN_SC","name":"超级电容储能柜","source":"Ren 等超级电容循环老化（113 只）","kind":"rul","n_assets":113},{"id":"CAPDATA3","name":"电解电容模组 · 存储老化","source":"CAPDATA3（8 只）","kind":"rul","n_assets":8},{"id":"NASA_EOS","name":"电解电容模组 · 电应力","source":"NASA #14（6 只）","kind":"rul","n_assets":6},{"id":"NASA_ES","name":"电解电容试验台 · 故障诊断","source":"NASA #12（24 只）","kind":"diagnosis","n_assets":24}]
