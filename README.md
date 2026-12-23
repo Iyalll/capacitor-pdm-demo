@@ -2,7 +2,7 @@
 
 在线访问：https://iyalll.github.io/capacitor-pdm-demo/
 
-本分支（`gh-pages`）存放打包后的静态页面，源码在 `main` 分支。数据来自公开数据集（NASA PCoE、CAPDATA3、Ren 等超级电容循环老化数据）。
+本仓库只存放打包后的静态页面。数据来自公开数据集（NASA PCoE、CAPDATA3、Ren 等超级电容循环老化数据）。
 
 ## 打开前请注意
 
